@@ -1,0 +1,12 @@
+/* Reset default margin/padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Optional: set default font and background */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fffaf0;
+}
